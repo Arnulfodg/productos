@@ -6,7 +6,7 @@ Herramientas de escritorio para equipos de QA. Son portables: se descargan, se e
 | Producto | Versión | Descarga para Windows | Guía |
 |---|---|---|---|
 | **Testia** | 1.4.0 | [Descargar Testia](https://github.com/Arnulfodg/productos/releases/latest/download/Testia-portable-windows.zip) | [Cómo se usa](testia/README.md) |
-| **MCP Android** | 0.10.0 | [Descargar MCP Android](https://github.com/Arnulfodg/productos/releases/latest/download/MCP-Android-portable-windows.zip) | [Cómo se usa](mcp-android/README.md) |
+| **MCP Android** | 0.10.1 | [Descargar MCP Android](https://github.com/Arnulfodg/productos/releases/latest/download/MCP-Android-portable-windows.zip) | [Cómo se usa](mcp-android/README.md) |
 <!-- /versiones -->
 
 Los enlaces descargan siempre la última versión.
