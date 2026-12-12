@@ -9,6 +9,7 @@ MCP Android te deja ver y manejar un teléfono Android desde el PC, y automatiza
 - **Ver y controlar el teléfono en vivo**, por cable o por WiFi (Android 11 o posterior).
 - **Grabar un recorrido y repetirlo** como prueba automática, sin IA. Sirve para apps de Android y para páginas web.
 - **Pedir pruebas en lenguaje natural** con Claude, OpenAI, Gemini u otros proveedores, usando tu propia API key.
+- **Probar una web en varios tamaños:** pantalla completa, tableta o móvil. Cada prueba se repite con el tamaño con el que se grabó.
 - **Guardar evidencias:** capturas, videos y reportes HTML.
 - **Llevar tus pruebas a otro equipo** con exportar e importar. Las contraseñas no van en el archivo.
 
