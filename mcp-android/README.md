@@ -35,6 +35,13 @@ Para probar una página web no necesitas teléfono: pulsa **🌐 Web**, pega el 
 2. Pulsa **✔ Comprobar un texto** para indicar qué debe aparecer.
 3. Pulsa **■ Terminar y guardar**. Después la repites con **▶ Ejecutar**.
 
+### Comprobar que un formulario rechaza un dato
+
+1. Mientras grabas, escribe el dato incorrecto y envía el formulario.
+2. Pulsa **✔ Comprobar un campo**, haz clic en el campo y elige **Debe ser inválido**.
+
+La prueba pasa si la página rechaza el dato y falla si lo acepta. Si una web solo cambia el color del borde, sin marcar el campo como erróneo, comprueba el texto del error con **✔ Comprobar un texto**.
+
 ## Conectarlo con Claude sin instalar
 
 ```
