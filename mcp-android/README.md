@@ -1,0 +1,49 @@
+# MCP Android
+
+MCP Android te deja ver y manejar un teléfono Android desde el PC, y automatizar pruebas de apps y de páginas web. También se conecta con Claude, que puede hacer las pruebas por ti.
+
+**[Descargar MCP Android para Windows](https://github.com/Arnulfodg/productos/releases/latest/download/MCP-Android-portable-windows.zip)**
+
+## Qué puedes hacer
+
+- **Ver y controlar el teléfono en vivo**, por cable o por WiFi (Android 11 o posterior).
+- **Grabar un recorrido y repetirlo** como prueba automática, sin IA. Sirve para apps de Android y para páginas web.
+- **Pedir pruebas en lenguaje natural** con Claude, OpenAI, Gemini u otros proveedores, usando tu propia API key.
+- **Guardar evidencias:** capturas, videos y reportes HTML.
+- **Llevar tus pruebas a otro equipo** con exportar e importar. Las contraseñas no van en el archivo.
+
+## Qué necesitas
+
+- Microsoft Edge o Google Chrome.
+- Internet la primera vez: el programa descarga ADB (unos 7 MB) directamente de Google.
+- Para Android, un teléfono con la depuración USB o inalámbrica activada.
+
+## Primer uso
+
+1. Extrae todo el ZIP.
+2. Elige cómo usarlo:
+   - **Sin instalar:** doble clic en `Abrir visor.bat`.
+   - **Instalado:** doble clic en `mcp-android.exe`. Crea el acceso directo y lo conecta con Claude Code y Claude Desktop si los tienes. No pide permisos de administrador.
+3. En el teléfono, activa **Opciones de desarrollador › Depuración USB**, conéctalo y acepta el aviso.
+
+Para probar una página web no necesitas teléfono: pulsa **🌐 Web**, pega el enlace y elige **Abrir**.
+
+## Crear una prueba sin IA
+
+1. En la pestaña **🧪 Pruebas**, pulsa **⏺ Grabar flujo** y haz el recorrido desde el visor.
+2. Pulsa **✔ Comprobar un texto** para indicar qué debe aparecer.
+3. Pulsa **■ Terminar y guardar**. Después la repites con **▶ Ejecutar**.
+
+## Conectarlo con Claude sin instalar
+
+```
+claude mcp add --scope user android -- "C:\ruta\mcp-android.exe"
+```
+
+Abre antes `Abrir visor.bat` una vez, para que se descargue ADB.
+
+## Licencia
+
+Pulsa **🔑** en el visor para ver los días que te quedan o solicitar una licencia.
+
+ADB (Android SDK Platform-Tools) es de Google y se rige por [sus condiciones](https://developer.android.com/studio/releases/platform-tools).
