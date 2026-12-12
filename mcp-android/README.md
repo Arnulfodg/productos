@@ -50,6 +50,12 @@ claude mcp add --scope user android -- "C:\ruta\mcp-android.exe"
 
 Abre antes `Abrir visor.bat` una vez, para que se descargue ADB.
 
+## Actualizar
+
+Cuando hay una versión nueva, el visor te avisa al abrirse. Pulsa **Actualizar** para descargarla, cierra MCP Android y reemplaza los archivos de la carpeta por los del ZIP nuevo. Tus pruebas se conservan.
+
+El aviso existe desde la versión 0.10.0. Si tienes una anterior, descarga la última a mano.
+
 ## Licencia
 
 Pulsa **🔑** en el visor para ver los días que te quedan o solicitar una licencia.

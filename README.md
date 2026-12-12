@@ -29,6 +29,10 @@ Cada producto empieza con una prueba gratis que se activa sola al abrirlo con in
 
 Para validar la licencia, el programa envía el ID del equipo, su nombre, el sistema operativo y la versión. El servidor anota además el país de la conexión.
 
+## Versiones nuevas
+
+Los programas consultan en GitHub si hay una versión más nueva y te avisan. No descargan ni instalan nada por su cuenta: tú decides cuándo actualizar.
+
 ## Comprobar la descarga
 
 Compara la suma del ZIP con la de `SHA256SUMS.txt`, en la [última publicación](https://github.com/Arnulfodg/productos/releases/latest):

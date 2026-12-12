@@ -28,6 +28,8 @@ Borrar `Testia.exe` no borra tus datos. Para eliminarlos, usa antes **Configurac
 
 ## Actualizar
 
-Cierra Testia, descarga la última versión y reemplaza `Testia.exe`. Tus datos se conservan.
+Cuando hay una versión nueva, Testia te avisa al abrirse. Pulsa **Actualizar** para descargarla, cierra Testia y reemplaza `Testia.exe`. Tus datos se conservan.
+
+El aviso existe desde la versión 1.4.0. Si tienes una anterior, descarga la última a mano.
 
 Los términos de uso vienen en el ZIP (`LICENSE.txt`) y en **Licencia › Términos de uso**.
