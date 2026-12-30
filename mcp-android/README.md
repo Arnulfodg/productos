@@ -7,6 +7,7 @@ MCP Android te deja ver y manejar un teléfono Android desde el PC, y automatiza
 ## Qué puedes hacer
 
 - **Ver y controlar el teléfono en vivo**, por cable o por WiFi (Android 11 o posterior).
+- **Enviar archivos al teléfono** arrastrándolos al visor, e instalar APK.
 - **Grabar un recorrido y repetirlo** como prueba automática, sin IA. Sirve para apps de Android y para páginas web.
 - **Pedir pruebas en lenguaje natural** con Claude, OpenAI, Gemini u otros proveedores, usando tu propia API key.
 - **Probar una web en varios tamaños:** pantalla completa, tableta o móvil. Cada prueba se repite con el tamaño con el que se grabó.
@@ -28,6 +29,14 @@ MCP Android te deja ver y manejar un teléfono Android desde el PC, y automatiza
 3. En el teléfono, activa **Opciones de desarrollador › Depuración USB**, conéctalo y acepta el aviso.
 
 Para probar una página web no necesitas teléfono: pulsa **🌐 Web**, pega el enlace y elige **Abrir**.
+
+## Enviar archivos al teléfono
+
+Arrastra uno o varios archivos al visor, o pulsa **Enviar archivo**. Se copian a la carpeta **Descargas** del teléfono, sin reemplazar los que ya existen.
+
+Si es un `.apk`, elige **Instalar** o **Solo copiar**. Las carpetas no se pueden enviar: arrastra los archivos que contienen.
+
+Disponible desde la versión 0.11.0.
 
 ## Crear una prueba sin IA
 
