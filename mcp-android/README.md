@@ -25,7 +25,7 @@ MCP Android te deja ver y manejar un teléfono Android desde el PC, y automatiza
 1. Extrae todo el ZIP.
 2. Elige cómo usarlo:
    - **Sin instalar:** doble clic en `Abrir visor.bat`.
-   - **Instalado:** doble clic en `mcp-android.exe`. Crea el acceso directo y lo conecta con Claude Code y Claude Desktop si los tienes. No pide permisos de administrador.
+   - **Instalado:** doble clic en `mcp-android.exe`. Crea el acceso directo y lo conecta con Claude Code si lo tienes. No pide permisos de administrador.
 3. En el teléfono, activa **Opciones de desarrollador › Depuración USB**, conéctalo y acepta el aviso.
 
 Para probar una página web no necesitas teléfono: pulsa **🌐 Web**, pega el enlace y elige **Abrir**.
@@ -51,7 +51,16 @@ Disponible desde la versión 0.11.0.
 
 La prueba pasa si la página rechaza el dato y falla si lo acepta. Si una web solo cambia el color del borde, sin marcar el campo como erróneo, comprueba el texto del error con **✔ Comprobar un texto**.
 
-## Conectarlo con Claude sin instalar
+## Usarlo con Claude Desktop
+
+1. En el visor, pulsa **Claude** y después **Conectar**.
+2. Sal de Claude Desktop (clic derecho en su icono junto al reloj › **Salir**) y vuelve a abrirlo.
+
+Mientras está conectado, Claude Desktop inicia MCP Android en segundo plano cada vez que se abre. Si no quieres que lo haga, pulsa **Desconectar**.
+
+**Si Claude Desktop te abre varias ventanas del visor**, tienes la versión 0.11.0 o una anterior: actualiza a la última.
+
+## Usarlo con Claude Code sin instalar
 
 ```
 claude mcp add --scope user android -- "C:\ruta\mcp-android.exe"
